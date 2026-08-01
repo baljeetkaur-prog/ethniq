@@ -1,0 +1,181 @@
+.footer {
+  background: #975b03;
+  color: white;
+  padding: 50px 20px 30px;
+  font-family: sans-serif;
+}
+
+.footerContainer {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+/* COLUMN */
+.footerCol h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footerCol p {
+  font-size: 14px;
+  margin: 15px 0;
+  color: #fff; 
+  opacity: 0.9;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footerCol p:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* SPACING */
+.mt {
+  margin-top: 20px;
+}
+
+/* BOTTOM SECTION */
+.footerBottom {
+  max-width: 1400px;
+  margin: 40px auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* FOLLOW */
+.follow h4 {
+  margin-bottom: 8px;
+}
+
+.icons {
+  display: flex;
+  gap: 12px;
+  font-size: 18px;
+}
+
+/* PAYMENTS */
+.payments {
+  text-align: right;
+}
+
+.secure {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.cardIcons {
+  display: flex;
+  gap: 10px;
+  font-size: 28px;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 15px;
+  font-size: 14px;
+  opacity: 0.85;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.cardImages {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cardImages {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.cardBox {
+  background: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.cardBox img {
+  width: 40px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footerContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .payments {
+    text-align: left;
+  }
+}
+
+@media (max-width: 500px) {
+  .footerContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footerLink {
+  display: block;
+  font-size: 14px;
+  margin: 15px 0;
+  color: #fff;
+  opacity: 0.9;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.footerLink:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+.footerBtn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 15px 0;
+  display: block;
+  width: fit-content;
+
+  font: inherit;
+  font-weight: 400; /* same as links */
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.footerBtn:hover {
+  opacity: 1;
+  text-decoration: underline;
+}

@@ -1,0 +1,249 @@
+.categorySection {
+  width: 100%;
+}
+
+/* EACH CATEGORY BLOCK */
+.categoryBlock {
+  padding: 70px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+}
+
+.categoryBlock.greyBg {
+  background: #f5f5f5; /* very light premium grey */
+}
+
+/* TITLE */
+.categoryTitle {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* GRID SAME AS NEW ARRIVALS */
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 1500px;
+  width: 100%;
+}
+
+/* PRODUCT CARD */
+.productCard {
+  display: flex;
+  flex-direction: column;
+}
+
+/* IMAGE BOX */
+.productImageBox {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* IMAGES */
+.productImage {
+  object-fit: cover;
+  transition: opacity 0.8s ease;
+}
+
+.defaultImg {
+  opacity: 1;
+}
+
+.hoverImg {
+  opacity: 0;
+}
+
+.productImageBox:hover .defaultImg {
+  opacity: 0;
+}
+
+.productImageBox:hover .hoverImg {
+  opacity: 1;
+}
+
+/* RATING */
+.ratingBadge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: flex;
+  gap: 5px;
+  padding: 3px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  background: rgba(255,255,255,0.85);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.star {
+  color: #f5b301;
+}
+
+/* TEXT */
+.productName {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.priceBox {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.discountPrice {
+  font-weight: 600;
+  color: #975b03;
+}
+
+.originalPrice {
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .productImageBox {
+    height: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .categoryTitle {
+    font-size: 22px;
+  }
+
+  .productImageBox {
+    height: 360px;
+  }
+}
+
+@media (max-width: 480px) {
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .productImageBox {
+    height: 260px;
+  }
+
+  .categoryBlock {
+    padding: 50px 14px;
+  }
+}
+.categoryBtnWrapper {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+}
+
+.categoryExploreBtn {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #c98b0e;
+  cursor: pointer;
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  transition: 0.3s ease;
+}
+
+.categoryExploreBtn:hover {
+  color: #a8740b;
+}
+@media (max-width: 480px) {
+  .categoryExploreBtn {
+    font-size: 13px;
+  }
+
+  .categoryBtnWrapper {
+    margin-top: 25px;
+  }
+}
+/* =========================
+   SKELETON LOADING UI
+========================= */
+
+.productSkeletonCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.productSkeletonImg {
+  width: 100%;
+  height: 420px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #eee 25%, #f5f5f5 37%, #eee 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+.productSkeletonText {
+  height: 14px;
+  width: 70%;
+  margin: 12px auto 6px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #eee 25%, #f5f5f5 37%, #eee 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+.productSkeletonPrice {
+  height: 12px;
+  width: 40%;
+  margin: 0 auto;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #eee 25%, #f5f5f5 37%, #eee 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+.priceBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.discountPercent {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ff905a;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .discountPercent {
+    font-size: 11px;
+  }
+}

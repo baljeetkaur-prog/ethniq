@@ -1,0 +1,546 @@
+.mainprodpgTopBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+.mainprodpgBreadcrumb {
+  font-size: 13px;
+  color: #777;
+}
+
+.mainprodpgSortBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mainprodpgSortBox select {
+  padding: 5px;
+}
+
+.mainprodpgDivider {
+  height: 1px;
+  background: #eee;
+  margin: 10px 0 20px;
+}
+.mainprodpgGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+
+/* IMAGE */
+.mainprodpgImage {
+  height: 180px;
+  background: #f5f5f5;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+/* GRID */
+.mainprodpgGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* CARD */
+.mainprodpgCard {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.mainprodpgImageBox {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mainprodpgImageBox:hover {
+  cursor: pointer;
+}
+
+/* IMAGE COMMON */
+.mainprodpgImage {
+  object-fit: cover;
+  transition: opacity 0.9s ease-in-out;
+}
+
+/* DEFAULT IMAGE */
+.mainprodpgDefaultImg {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* HOVER IMAGE */
+.mainprodpgHoverImg {
+  opacity: 0;
+  z-index: 2;
+}
+
+/* HOVER EFFECT */
+.mainprodpgImageBox:hover .mainprodpgDefaultImg {
+  opacity: 0;
+}
+
+.mainprodpgImageBox:hover .mainprodpgHoverImg {
+  opacity: 1;
+}
+
+/* RATING BADGE */
+.mainprodpgRatingBadge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  padding: 3px 10px;
+  font-size: 14px;
+  color: #222;
+  font-weight: 600;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+}
+
+.mainprodpgStar {
+  color: #f5b301;
+  font-size: 16px;
+}
+
+/* NAME */
+.mainprodpgName {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+
+/* PRICE */
+.mainprodpgPriceBox {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.mainprodpgDiscountPrice {
+  font-size: 16px;
+  font-weight: 600;
+  color: #975b03;
+}
+
+.mainprodpgOriginalPrice {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mainprodpgImageBox {
+    height: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .mainprodpgImageBox {
+    height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .mainprodpgImageBox {
+    height: 260px;
+  }
+
+  .mainprodpgName {
+    font-size: 14px;
+  }
+
+  .mainprodpgDiscountPrice {
+    font-size: 14px;
+  }
+
+  .mainprodpgOriginalPrice {
+    font-size: 12px;
+  }
+}
+@media (max-width: 1200px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* small tablets */
+@media (max-width: 900px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+/* very small phones */
+@media (max-width: 420px) {
+  .mainprodpgGrid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .mainprodpgImageBox {
+    height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainprodpgImageBox {
+    height: 240px;
+  }
+}
+@media (max-width: 600px) {
+  .mainprodpgTopBar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .mainprodpgSortBox {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+.mainprodpgGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* tablets */
+@media (max-width: 1200px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* small tablets + mobile */
+@media (max-width: 768px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+/* extra small phones — STILL 2 columns */
+@media (max-width: 480px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+/* =========================
+   SKELETON
+========================= */
+
+.mainprodpgSkeletonCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.mainprodpgSkeletonImage {
+  width: 100%;
+  height: 450px;
+  border-radius: 6px;
+  background: #ececec;
+}
+
+.mainprodpgSkeletonText {
+  width: 70%;
+  height: 16px;
+  margin: 14px auto 8px;
+  border-radius: 4px;
+  background: #ececec;
+}
+
+.mainprodpgSkeletonPrice {
+  width: 40%;
+  height: 14px;
+  margin: 0 auto;
+  border-radius: 4px;
+  background: #ececec;
+}
+
+/* SHIMMER EFFECT */
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+
+  width: 150%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.5),
+    transparent
+  );
+
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    left: 150%;
+  }
+}
+.mainprodpgGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.productImageBox {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.productImageBox:hover {
+  cursor: pointer;
+}
+
+/* both images overlap */
+.productImage {
+  object-fit: cover;
+  transition: opacity 0.9s ease-in-out;
+}
+
+/* default visible */
+.defaultImg {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* hover image hidden initially */
+.hoverImg {
+  opacity: 0;
+  z-index: 2;
+}
+
+/* HOVER EFFECT */
+.productImageBox:hover .defaultImg {
+  opacity: 0;
+}
+
+.productImageBox:hover .hoverImg {
+  opacity: 1;
+}
+
+/* RATING BADGE */
+.ratingBadge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  padding: 2px 5px;
+
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+.star {
+  color: #f5b301;
+  font-size: 16px;
+}
+
+/* NAME */
+.productName {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+
+/* PRICE */
+.priceBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.discountPrice {
+  font-size: 16px;
+  font-weight: 600;
+  color: #975b03;
+}
+
+.originalPrice {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.discountPercent {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ff905a;
+  white-space: nowrap;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .productImageBox {
+    height: 420px;
+  }
+}
+
+@media (max-width: 900px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .productImageBox {
+    height: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .productImageBox {
+    height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainprodpgGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .productImageBox {
+    height: 260px;
+  }
+
+  .productName {
+    font-size: 14px;
+  }
+  .discountPrice {
+    font-size: 14px;
+  }
+}
+
+/* =========================
+   SKELETON
+========================= */
+.skeletonCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.skeletonBox {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f3f3f3;
+}
+
+.skeletonImage {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #eeeeee 25%, #f5f5f5 50%, #eeeeee 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeletonLine {
+  height: 14px;
+  margin: 10px auto 0;
+  border-radius: 4px;
+  background: #eee;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeletonLine.title {
+  width: 70%;
+  height: 16px;
+}
+
+.skeletonLine.price {
+  width: 40%;
+  height: 14px;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}

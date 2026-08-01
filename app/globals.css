@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Premium Font Variables */
+  --font-playfair: "Playfair Display", serif;
+  --font-cormorant: "Cormorant Garamond", serif;
+  --font-inter: "Inter", system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-cormorant);
+  --font-heading: var(--font-playfair);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+html, body, #__next {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #fff !important;
+}
+
+
+/* Base Styles */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ==================== HEADINGS - BETTER SPACING ==================== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;        /* Much gentler default */
+}
+
+h1 {
+  font-size: 3.4rem;
+  letter-spacing: -0.01em;         /* Almost neutral for large titles */
+  @apply md:text-5xl;
+}
+
+h2 {
+  font-size: 2.75rem;
+  letter-spacing: -0.012em;
+  @apply md:text-4xl;
+}
+
+h3 {
+  font-size: 2rem;
+  letter-spacing: 0em;             /* Neutral spacing */
+}
+
+h4 {
+  font-size: 1.65rem;
+  letter-spacing: 0.01em;
+}
+
+/* Elegant serif for descriptions */
+.bridal-text,
+.product-description,
+.romantic-text,
+.quotation {
+  font-family: var(--font-cormorant);
+  line-height: 1.8;
+  letter-spacing: 0.015em;
+}
+
+/* Body Text */
+p, li, span, a {
+  font-family: var(--font-inter);
+  line-height: 1.75;
+}
+
+/* Buttons */
+button, .btn {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Brand / Logo */
+.logo, .brand-name {
+  font-family: var(--font-playfair);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}

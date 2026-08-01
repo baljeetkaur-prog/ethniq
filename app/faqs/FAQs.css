@@ -1,0 +1,177 @@
+.faqSection {
+  width: 100%;
+  background: #f3f3f3;
+  padding: 60px 20px;
+}
+
+.faqWrapper {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.faqBox {
+  background: #fff;
+  padding: 50px;
+}
+
+.faqHeader {
+  margin-bottom: 15px;
+  padding-bottom: 20px;
+}
+
+.faqHeader h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 14px;
+  letter-spacing: 0.3px;
+  text-align: center;
+}
+
+.faqHeader p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #666;
+  text-align: center;
+  max-width: 1000px;
+}
+
+.faqContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.faqCard {
+  padding: 28px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.faqCard:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.faqCard h2 {
+  font-size: 21px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.faqCard p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 992px) {
+
+  .faqSection {
+    padding: 45px 18px;
+  }
+
+  .faqWrapper {
+    padding: 38px 32px;
+  }
+
+  .faqHeader h1 {
+    font-size: 30px;
+  }
+
+  .faqCard h2 {
+    font-size: 19px;
+  }
+
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .faqSection {
+    padding: 28px 16px;
+    background: #fff;
+  }
+
+  .faqHeader h1,
+  .faqHeader p {
+    text-align: left;
+  }
+
+  .faqWrapper {
+    padding: 0;
+    background: transparent;
+  }
+
+  .faqBox {
+    padding: 0;
+    margin: 0;
+  }
+
+  .faqHeader {
+    margin-bottom: 4px;
+    padding-bottom: 0;
+  }
+
+  .faqHeader h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+  }
+
+  .faqHeader p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .faqCard {
+    padding: 20px 0;
+  }
+
+  .faqCard h2 {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .faqCard p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .faqSection {
+    padding: 28px 12px;
+  }
+
+  .faqHeader h1 {
+    font-size: 22px;
+  }
+
+  .faqHeader p {
+    font-size: 13px;
+  }
+
+  .faqCard h2 {
+    font-size: 16px;
+  }
+
+  .faqCard p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+}

@@ -1,0 +1,321 @@
+.newArrivalsSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+background: #fffcf7;
+}
+
+.newArrivalsWrapper {
+  max-width: 1500px;
+  width: 100%;
+  text-align: center;
+}
+
+.newArrivalsTitle {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* GRID */
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+.productImageBox {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.productImageBox:hover{
+    cursor: pointer;
+}
+
+/* both images overlap */
+.productImage {
+  object-fit: cover;
+  transition: opacity 0.9s ease-in-out;
+}
+
+/* default visible */
+.defaultImg {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* hover image hidden initially */
+.hoverImg {
+  opacity: 0;
+  z-index: 2;
+}
+
+/* HOVER EFFECT */
+.productImageBox:hover .defaultImg {
+  opacity: 0;
+}
+
+.productImageBox:hover .hoverImg {
+  opacity: 1;
+}
+.ratingBadge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  padding: 2px 5px;
+
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+.star {
+    color: #f5b301;
+  font-size: 16px;
+}
+
+/* NAME */
+.productName {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+.priceBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+.discountPrice {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333; 
+}
+
+.originalPrice {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .productImageBox {
+    height: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .productImageBox {
+    height: 400px;
+  }
+
+  .newArrivalsTitle {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .newArrivalsSection {
+    padding: 40px 14px; /* equal left & right spacing */
+  }
+
+  .newArrivalsWrapper {
+    width: 100%;
+    padding: 0;
+  }
+
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .productImageBox {
+    height: 260px;
+  }
+
+  .newArrivalsTitle {
+    font-size: 20px;
+  }
+
+  .productName {
+    font-size: 14px;
+  }
+
+  .discountPrice {
+    font-size: 14px;
+  }
+
+  .originalPrice {
+    font-size: 12px;
+  }
+}
+.exploreMoreWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.exploreMoreBtn {
+  background: transparent;
+  border: none;
+  padding: 0;
+
+  font-size: 18px;
+  font-weight: 500;
+  color: #c98b0e;
+
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.exploreMoreBtn:hover {
+  color: #a8740b;
+  opacity: 0.9;
+}
+@media (max-width: 1200px) {
+  .exploreMoreBtn {
+    font-size: 15px;
+    padding: 10px 18px;
+  }
+}
+
+@media (max-width: 992px) {
+  .exploreMoreBtn {
+    font-size: 14px;
+    padding: 9px 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .exploreMoreWrapper {
+    margin-top: 30px;
+  }
+
+  .exploreMoreBtn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .exploreMoreWrapper {
+    margin-top: 25px;
+  }
+
+  .exploreMoreBtn {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .exploreMoreBtn {
+    font-size: 12px;
+    padding: 7px 12px;
+  }
+}
+/* =========================
+   SKELETON BASE CARD
+========================= */
+.skeletonCard {
+  display: flex;
+  flex-direction: column;
+}
+
+/* IMAGE SKELETON */
+.skeletonBox {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f3f3f3;
+}
+
+.skeletonImage {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #eeeeee 25%,
+    #f5f5f5 50%,
+    #eeeeee 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* TEXT SKELETON */
+.skeletonLine {
+  height: 14px;
+  margin: 10px auto 0;
+  border-radius: 4px;
+  background: #eee;
+  animation: shimmer 1.5s infinite;
+}
+
+.skeletonLine.title {
+  width: 60%;
+  height: 16px;
+}
+
+.skeletonLine.price {
+  width: 40%;
+  height: 14px;
+}
+
+/* SHIMMER ANIMATION */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.discountPercent {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ff905a;
+  white-space: nowrap;
+  align-self: center;
+}

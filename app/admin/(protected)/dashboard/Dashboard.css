@@ -1,0 +1,209 @@
+/* ===== ADMIN DASHBOARD STYLES ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+.adminDashboard {
+  min-height: 100vh;
+  background: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar - Reduced Height */
+.adminNavbar {
+  background: white;
+  padding: 12px 30px;        /* Reduced padding */
+  height: 68px;              /* Fixed smaller height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Logo - Reduced Size */
+.navLeft img {
+  width: 80px;
+  height: auto;
+}
+
+/* Logout Button */
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  background: #b88a44;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.logoutBtn:hover {
+  background: #9f7332;
+}
+
+/* Rest of your styles remain the same */
+.dashboardContainer {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.adminSidebar {
+  width: 260px;
+  background: white;
+  border-right: 1px solid #eee;
+  padding: 30px 20px;
+  flex-shrink: 0;
+}
+
+.adminSidebar h3 {
+  color: #666;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  padding-left: 12px;
+}
+
+.adminSidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.adminSidebar li {
+  padding: 14px 16px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #444;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.adminSidebar li:hover {
+  background: #fdf4eb;
+  color: #b88a44;
+}
+
+.dashboardMain {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.welcomeCard {
+  background: white;
+  padding: 32px;
+  margin-bottom: 35px;
+}
+
+.welcomeCard h2 {
+  margin: 0 0 8px 0;
+  color: #222;
+  font-size: 28px;
+}
+
+.welcomeCard p {
+  color: #666;
+  margin: 0;
+  font-size: 16px;
+}
+
+.sectionTitle {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.actionCard {
+  background: white;
+  padding: 28px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.actionIcon {
+  font-size: 32px;
+  color: #b88a44;
+  margin-bottom: 16px;
+}
+
+.actionCard h4 {
+  margin: 0 0 8px 0;
+  color: #222;
+}
+
+.actionCard p {
+  color: #777;
+  margin: 0;
+  font-size: 14.5px;
+}
+
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dashboardContainer {
+    flex-direction: column;
+  }
+
+  .adminSidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+    padding: 20px;
+  }
+
+  .dashboardMain {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .adminNavbar {
+    padding: 10px 20px;
+    height: 64px;
+  }
+
+  .navLeft img {
+    width: 95px;
+  }
+
+  .dashboardMain {
+    padding: 20px;
+  }
+}

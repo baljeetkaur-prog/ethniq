@@ -1,0 +1,232 @@
+* {
+  box-sizing: border-box;
+}
+
+.adminProductsPage {
+  min-height: 100vh;
+  background: #f8f4ee;
+  padding: 30px 20px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.adminProductsContainer {
+  max-width: 720px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.adminProductsHeader {
+  padding: 24px 32px;
+  background: linear-gradient(135deg, #b88a44, #9f7332);
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.adminProductsHeader h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.backBtn {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.backBtn:hover {
+  background: rgba(255,255,255,0.3);
+  transform: translateX(-4px);
+}
+
+/* FORM */
+.adminProductsForm {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formGroup label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: #b88a44;
+  box-shadow: 0 0 0 3px rgba(184, 138, 68, 0.15);
+}
+
+.priceInputWrapper {
+  position: relative;
+}
+
+.priceInputWrapper span {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  font-weight: 600;
+  font-size: 16px;
+  z-index: 1;
+}
+
+.priceInputWrapper input {
+  padding-left: 42px;
+  width: 100%;
+}
+
+/* Primary Image */
+.primaryImageSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.primaryPreview {
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  max-width: 140px;
+}
+
+/* Variants */
+.variantsSection {
+  margin-top: 10px;
+}
+
+.variantCard {
+  border: 2px solid #f0e6d2;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+  background: #fdfaf5;
+  transition: border-color 0.3s ease;
+}
+
+.variantCard:hover {
+  border-color: #d4b88a;
+}
+
+.variantCard input {
+  margin-bottom: 10px;
+}
+
+.sizeRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.sizeRow input {
+  flex: 1;
+}
+
+/* Buttons */
+.addBtn {
+  background: #f4e9d8;
+  color: #9f7332;
+  border: 1px solid #e5d4b8;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.addBtn:hover {
+  background: #e8d9c0;
+  transform: translateY(-1px);
+}
+
+.submitBtn {
+  height: 56px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #b88a44, #9f7332);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(184, 138, 68, 0.3);
+}
+
+.submitBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Checkboxes */
+.flagGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.flagGroup label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .adminProductsContainer {
+    margin: 10px;
+  }
+  
+  .adminProductsForm {
+    padding: 24px 20px;
+  }
+  
+  .variantCard {
+    padding: 16px;
+  }
+}

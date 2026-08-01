@@ -1,0 +1,65 @@
+.vp-wrapper {
+  padding: 24px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.vp-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.vp-table-wrap {
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.vp-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.vp-table th,
+.vp-table td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.vp-table th {
+  background: #111;
+  color: #fff;
+  font-weight: 500;
+}
+
+.vp-table tr:hover {
+  background: #f2f2f2;
+}
+.vp-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.vp-icon {
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.vp-icon.edit {
+  color: #007bff;
+}
+
+.vp-icon.delete {
+  color: #e63946;
+}
+
+.vp-icon:hover {
+  transform: scale(1.2);
+}

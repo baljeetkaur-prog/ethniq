@@ -1,0 +1,313 @@
+.signup-wrapper {
+  height: 100vh;
+  background: #f3f3f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-box {
+  width: 450px;
+  background: #fff;
+  padding: 30px;
+  text-align: center;
+}
+
+.signup-logo {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;  /* 👈 center horizontally */
+  align-items: center;
+}
+
+.signup-title {
+  font-size: 20px;
+  margin: 10px 0 5px;
+  font-weight: 600; 
+  text-align: center; 
+  color: #333; 
+}
+
+.signup-subtitle {
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-form input {
+  padding: 10px 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.signup-form button {
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 18px 0;
+  gap: 10px;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.divider p {
+  font-size: 12px;
+  color: #777;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-size: 15px; 
+  margin-bottom: 15px;
+}
+
+.terms {
+  font-size: 11px;
+  color: #777;
+  margin-top: 10px;
+}
+
+.terms a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.privacy {
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+.privacy a {
+  color: #000;
+  font-weight: 500;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  margin-bottom: 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* 👈 space between logo & text */
+}
+/* =========================================================
+   TABLETS
+========================================================= */
+@media (max-width: 992px) {
+
+  .signup-wrapper {
+    padding: 20px;
+  }
+
+  .signup-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 28px 24px;
+  }
+
+  .signup-title {
+    font-size: 22px;
+  }
+
+  .signup-subtitle {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .signup-form input {
+    font-size: 14px;
+  }
+
+  .signup-form button,
+  .google-btn {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+@media (max-width: 768px) {
+
+  .signup-wrapper {
+    padding: 16px;
+    align-items: center;
+    min-height: 100vh;
+    height: auto;
+  }
+
+  .signup-box {
+    width: 100%;
+    padding: 24px 18px;
+
+  }
+
+  .signup-logo {
+    margin-bottom: 16px;
+  }
+
+  .signup-title {
+    font-size: 20px;
+    margin-top: 0;
+  }
+
+  .signup-subtitle {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+  }
+
+  .signup-form {
+    gap: 12px;
+  }
+
+  .signup-form input {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .signup-form button {
+    padding: 13px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .divider {
+    margin: 16px 0;
+  }
+
+  .google-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .terms {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .privacy {
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+@media (max-width: 480px) {
+
+  .signup-wrapper {
+    padding: 12px;
+    background: #fff;
+  }
+
+  .signup-box {
+    padding: 20px 14px;
+    box-shadow: none;
+  }
+
+  .signup-logo img {
+    width: 140px !important;
+    height: auto !important;
+  }
+
+  .signup-title {
+    font-size: 18px;
+  }
+
+  .signup-subtitle {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+
+  .signup-form {
+    gap: 10px;
+  }
+
+  .signup-form input {
+    padding: 11px;
+    font-size: 13px;
+  }
+
+  .signup-form button {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .google-btn {
+    padding: 11px;
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .google-btn img {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  .divider p {
+    font-size: 11px;
+  }
+
+  .terms {
+    font-size: 11px;
+  }
+
+  .privacy {
+    font-size: 11px;
+  }
+
+  .error {
+    font-size: 11px;
+  }
+}
+.signup-form input {
+  color: #444; /* visible dark grey */
+}
+
+.signup-form input::placeholder {
+  color: #666; /* readable grey */
+  opacity: 1;
+}
+.google-btn {
+  color: #444;
+  font-weight: 500;
+}
+.toggle-auth {
+  cursor: pointer;
+  color: #000;
+  font-weight: 500;
+}

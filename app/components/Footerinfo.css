@@ -1,0 +1,46 @@
+.footerInfoSection {
+  width: 100%;
+  background: #f3f3f3;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.footerInfoWrapper {
+  max-width: 1500px;
+  width: 100%;
+}
+
+.footerSubtitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 25px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.footerText {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.footerTags {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #666;
+  word-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+
+  .footerSubtitle {
+    font-size: 16px;
+  }
+
+  .footerText,
+  .footerTags {
+    font-size: 13px;
+  }
+}

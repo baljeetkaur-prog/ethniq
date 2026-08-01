@@ -1,0 +1,134 @@
+.featcatSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  background: #fff; 
+}
+
+.featcatWrapper {
+  max-width: 1500px;
+  width: 100%;
+  text-align: center;
+}
+
+.featcatTitle {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* GRID */
+.featcatGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* CARD */
+.featcatCard {
+  position: relative;
+}
+.featcatCard:hover{
+    cursor: pointer;
+}
+
+/* IMAGE BOX */
+.featcatImageBox {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* IMAGE */
+.featcatImage {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* hover effect */
+.featcatImageBox:hover .featcatImage:hover {
+  cursor: pointer;
+}
+
+/* OVERLAY */
+.featcatOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.05)
+  );
+  z-index: 1;
+}
+
+.featcatName {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+
+  font-size: 25px;
+  font-weight: 500;
+  color: #fff;
+
+  /* ✨ premium typography */
+  font-family: "Playfair Display", "Cormorant Garamond", serif;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .featcatGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featcatImageBox {
+    height: 360px;
+  }
+}
+
+@media (max-width: 768px) {
+  .featcatTitle {
+    font-size: 24px;
+  }
+
+  .featcatImageBox {
+    height: 300px;
+  }
+
+  .featcatName {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .featcatSection {
+    padding: 40px 14px;
+  }
+
+  .featcatGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .featcatImageBox {
+    height: 240px;
+  }
+
+  .featcatTitle {
+    font-size: 20px;
+  }
+
+  .featcatName {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+}

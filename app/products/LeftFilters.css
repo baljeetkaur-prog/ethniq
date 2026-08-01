@@ -1,0 +1,280 @@
+.leftFilters {
+  width: 250px;
+  border-right: 1px solid #eee;
+  padding-right: 15px;
+   color: #000;
+}
+.leftFilters * {
+  color: #000;
+}
+
+/* HEADER */
+.filterHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.filterHeader h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+
+.clearBtn {
+  font-size: 12px;
+  color: goldenrod;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600; 
+}
+
+.filterBlock {
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #eee; /* grey divider */
+}
+.filterBlock h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 600;        /* slightly bold */
+  text-transform: uppercase; /* CAPITAL */
+  letter-spacing: 0.5px;   /* premium spacing */
+    color: #000;
+
+}
+/* LABELS */
+.filterBlock label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  margin-bottom: 6px;
+    color: #000;
+}
+.priceSliderWrap {
+  position: relative;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+/* track */
+.priceTrack {
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: #ddd;
+  border-radius: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* shared slider */
+.range {
+  position: absolute;
+  width: 100%;
+  pointer-events: none;
+  appearance: none;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+}
+
+/* MIN slider (left handle) */
+.rangeMin {
+  z-index: 2;
+}
+
+/* MAX slider (right handle) */
+.rangeMax {
+  z-index: 3;
+}
+
+/* thumb */
+.range::-webkit-slider-thumb {
+  pointer-events: all;
+  width: 14px;
+  height: 14px;
+  background: goldenrod;
+  border-radius: 50%;
+  cursor: pointer;
+  appearance: none;
+  border: 2px solid white;
+}
+/* OPTIONAL: make min/max visually layered */
+.rangeMin {
+  z-index: 2;
+}
+
+.rangeMax {
+  z-index: 1;
+}
+.colorGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; /* reduced spacing */
+}
+
+
+.colorGrid label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-bottom: 0; /* remove extra spacing */
+}
+.colorName {
+  text-transform: capitalize;
+}
+
+
+.colorDot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+}
+
+/* COLORS */
+.colorDot.green { background: green; }
+.colorDot.pink { background: pink; }
+.colorDot.black { background: black; }
+.colorDot.red { background: red; }
+.colorDot.blue { background: blue; }
+.colorDot.yellow { background: gold; }
+
+/* ===== CHECKBOX + RADIO BASE STYLE ===== */
+input[type="checkbox"],
+input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid #b5b5b5;  /* soft grey */
+  cursor: pointer;
+  position: relative;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+/* hover effect */
+input[type="checkbox"]:hover,
+input[type="radio"]:hover {
+  border-color: #888;
+}
+
+/* checked state */
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+  border-color: goldenrod;
+  background: goldenrod;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+
+  /* PERFECT CENTERING */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -60%) rotate(45deg);
+}
+/* RADIO inner dot */
+input[type="radio"] {
+  border-radius: 50%;
+}
+
+input[type="radio"]:checked::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  top: 3px;
+  left: 3px;
+}
+@media (max-width: 768px) {
+  .leftFilters {
+    width: 100%;
+    max-height: none;     /* 👈 remove restriction */
+    overflow: visible;    /* 👈 no inner scroll */
+    border-right: none;
+    padding-right: 0;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+  }
+
+  .filterBlock {
+    margin-bottom: 18px;
+  }
+}
+/* =========================
+   FILTER SKELETON
+========================= */
+
+.filtersSkeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.filterSkeletonBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filterSkeletonTitle {
+  width: 100px;
+  height: 18px;
+  border-radius: 4px;
+  background: #ececec;
+}
+
+.filterSkeletonOption {
+  width: 80%;
+  height: 14px;
+  border-radius: 4px;
+  background: #ececec;
+}
+
+/* SHIMMER */
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+
+  width: 150%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.5),
+    transparent
+  );
+
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    left: 150%;
+  }
+}

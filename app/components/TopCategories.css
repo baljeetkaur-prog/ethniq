@@ -1,0 +1,110 @@
+.topCategoriesSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.topCategoriesWrapper {
+  max-width: 1500px;
+  width: 100%;
+  text-align: center;
+}
+
+
+.categoriesGrid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scrollbar-width: none; /* Firefox */
+}
+.categoriesGrid::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+
+.categoryCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  flex: 0 0 auto; /* IMPORTANT: prevents shrinking into grid */
+}
+
+.categoryCircle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+}
+/* IMAGE */
+.categoryImage {
+  object-fit: cover;
+}
+
+.categoryName {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+@media (max-width: 768px) {
+  .categoriesGrid {
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .categoryCircle {
+    width: 22vw;
+    height: 22vw;
+    max-width: 110px;
+    max-height: 110px;
+    min-width: 70px;
+    min-height: 70px;
+  }
+
+  .categoryName {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .categoryCircle {
+    width: 16vw;
+    height: 16vw;
+
+    max-width: 75px;
+    max-height: 75px;
+
+    min-width: 50px;
+    min-height: 50px;
+  }
+
+  .categoryName {
+    font-size: 9px;
+    margin-top: 4px;
+  }
+
+  .categoriesGrid {
+    gap: 4px;
+  }
+}
+@media (max-width: 768px) {
+  .topCategoriesSection {
+    padding: 40px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topCategoriesSection {
+    padding: 25px 12px;
+  }
+}

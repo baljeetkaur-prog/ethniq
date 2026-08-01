@@ -1,0 +1,11 @@
+.cta-image-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.cta-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}

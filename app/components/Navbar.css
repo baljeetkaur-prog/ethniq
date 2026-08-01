@@ -1,0 +1,564 @@
+/* Wrapper */
+.navbar-wrapper {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Max Width Container */
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.topbar {
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.topbar-track {
+  display: flex;
+  width: max-content;
+animation: scroll 35s linear infinite;
+}
+.topbar-content {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* controls spacing */
+}
+
+.offer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  padding: 10px 0; /* REMOVE side padding */
+}
+
+
+/* Smooth infinite animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+/* ⚪ Main Navbar */
+.navbar-main {
+  background: #fff;
+}
+
+.navbar-main .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 90px;
+}
+
+/* Left */
+.nav-left {
+  flex: 1;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  border: 1px solid #eee;
+  padding: 8px 14px;           /* Reduced horizontal, kept balanced */
+  border-radius: 30px;
+  max-width: 300px;            /* Slightly increased */
+  transition: all 0.3s ease;
+  height: 46px;                /* Fixed height for consistency */
+  box-sizing: border-box;
+}
+.search-box input {
+  border: none;
+  outline: none;
+  margin-left: 10px;
+  width: 100%;
+  background: transparent;
+  font-size: 14.5px;
+  line-height: 1.4;            /* Important fix */
+  padding: 0;                  /* Let container handle padding */
+  height: 100%;                /* Take full height */
+  color: #333;
+}
+/* Placeholder styling */
+.search-box input::placeholder {
+  color: #999;
+  font-size: 13px;
+}
+
+/* Optional: focus effect (recommended) */
+.search-box:focus-within {
+  background: #fff;
+  border-color: #ccc;
+}
+.nav-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-center img {
+  width: 60px;
+  height: auto;
+  object-fit: contain;
+  
+  transform: scale(1.9);
+  transform-origin: center;
+  margin-top: 15px;           /* Push down */
+}
+/* Right */
+.nav-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.nav-icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* 🔗 Links */
+.nav-links {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.links-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px 0;
+}
+
+.links-container a {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.links-container a:hover {
+  color: #8e5905; 
+}
+/* Dropdown container */
+.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Title */
+.dropdown-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #000;
+  font-size: 15px;
+}
+
+.dropdown:hover .dropdown-title {
+  color: #8e5905;
+}
+/* Chevron */
+.chevron {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+}
+
+/* Rotate on hover */
+.dropdown:hover .chevron {
+  transform: rotate(180deg);
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 170%;
+  left: 0;
+  background: #fff;
+  padding: 10px 0;
+  min-width: 200px;
+  display: none;
+  border: 1px solid #ededed;
+  flex-direction: column;
+  z-index: 100;
+}
+.dropdown::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 100%;
+  height: 10px;
+}
+
+/* Links inside */
+.dropdown-menu a {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-menu a:hover {
+  background: #f5f5f5;
+}
+
+/* Show on hover */
+.dropdown:hover .dropdown-menu {
+  display: flex;
+}
+/* Hamburger hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 260px;
+  height: 100dvh;           /* ✅ Use dvh for mobile */
+  max-height: 100dvh;       /* ✅ Extra safety */
+  background: #f8f3e8;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: 0.4s ease;
+  z-index: 999;
+  
+  overflow-y: auto;         /* ✅ Keep this */
+  overflow-x: hidden;
+  
+  -webkit-overflow-scrolling: touch;   /* ✅ Momentum scroll on iOS */
+  overscroll-behavior: contain;
+  scrollbar-width: none;               /* Hide scrollbar */
+}
+/* Hide scrollbar */
+.sidebar::-webkit-scrollbar {
+  display: none;
+}
+.sidebar {
+  scrollbar-width: none;
+}
+
+/* Open state */
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: flex-end; /* 🔥 pushes icon to right */
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* improve click area + modern feel */
+.close-btn {
+  font-size: 16px;
+  color: #6b3e0a;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+/* Sidebar links */
+.sidebar a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  /* Hide search */
+  .search-box {
+    display: none;
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+  }
+
+  /* Adjust navbar height */
+  .navbar-main .container {
+    height: 70px;
+  }
+
+  /* Logo smaller */
+  .nav-center img {
+    width: 140px;
+    height: auto;
+  }
+
+  /* Keep icons right */
+  .nav-right {
+    gap: 15px;
+  }
+
+  .nav-icon {
+    font-size: 18px;
+  }
+
+  /* Hide bottom nav links */
+  .nav-links {
+    display: none;
+  }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+
+  .nav-center img {
+    width: 120px;
+  }
+
+  .nav-icon {
+    font-size: 17px;
+  }
+
+  .hamburger {
+    font-size: 20px;
+  }
+}
+.nav-icon,
+.hamburger {
+  color: #000; /* 🔥 force black */
+}
+.user-logged {
+  display: flex;
+  align-items: center;
+  gap: 4px; /* 🔥 very tight like Biba */
+  text-decoration: none;
+  color: #111;
+}
+
+/* avatar container */
+.avatar-wrapper {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* icon avatar */
+.avatar-icon {
+  font-size: 20px;
+  color: #111;
+}
+
+/* 🔥 verified tick badge (top-right circle) */
+.online-dot {
+  position: absolute;
+  top: -4px;
+  right: -3px;
+  width: 15px;
+  height: 15px;
+  background: #22c55e;
+  border-radius: 50%;
+  border: 2px solid #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* white tick */
+.online-dot::after {
+  content: "✓";
+  font-size: 8px;
+  color: #fff;
+  font-weight: bold;
+  line-height: 1;
+}
+
+/* text */
+.hello-text {
+  font-size: 12px;  /* 🔥 small like ecommerce */
+  color: #444;
+  text-decoration: underline; /* like image */
+  text-underline-offset: 3px;
+  font-weight: 600; 
+}
+
+/* name slightly darker */
+.user-name {
+  color: #111;
+  font-size: 12px; 
+}
+.cart-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -10px;
+  right: -9px;
+
+  background: #b5862e;
+  color: white;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  width: 18px;
+  height: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  /* 🔥 FIX FOR PERFECT CENTER */
+  line-height: 1;
+  text-align: center;
+  padding: 0;
+  transform: translateZ(0);
+}
+.cat-skeleton {
+  height: 15px;
+  width: 100%;
+  margin: 10px 0;
+  background: linear-gradient(
+    90deg,
+    #f2f2f2 25%,
+    #e6e6e6 37%,
+    #f2f2f2 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  /* 🎯 premium dark bluish glass effect */
+  background: rgba(10, 15, 30, 0.55);
+
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+
+  z-index: 998; /* just below sidebar (999) */
+  animation: fadeInOverlay 0.3s ease;
+}
+
+/* smooth fade */
+@keyframes fadeInOverlay {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (max-width: 768px) {
+
+  /* hide hello text on mobile */
+  .hello-text {
+    display: none;
+  }
+
+  /* make user icon aligned nicely */
+  .user-logged {
+    gap: 0;
+  }
+
+  /* slightly smaller avatar */
+  .avatar-wrapper {
+    width: 26px;
+    height: 26px;
+  }
+
+  .avatar-icon {
+    font-size: 18px;
+  }
+
+  .online-dot {
+    width: 13px;
+    height: 13px;
+    top: -3px;
+    right: -2px;
+  }
+
+  .online-dot::after {
+    font-size: 7px;
+  }
+}
+/* MOBILE OCCASION SECTION */
+.sidebarOccasions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.sidebarOccasionTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #8e5905;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.emptyOccasion {
+  font-size: 13px;
+  color: #777;
+}
+@media (max-width: 768px) {
+  .nav-center img {
+    width: 50px;         /* Reduced from 140px */
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-center img {
+    width: 40px;         /* Reduced from 120px */
+  }
+}
+/* Better mobile scroll experience */
+@media (max-width: 768px) {
+  .sidebar {
+    padding-bottom: 40px;           /* Extra breathing room at bottom */
+  }
+
+  /* Ensure all content can be reached */
+  .sidebarOccasions {
+    margin-bottom: 20px;
+  }
+}

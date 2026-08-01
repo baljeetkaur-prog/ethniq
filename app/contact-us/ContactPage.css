@@ -1,0 +1,242 @@
+.contactSection {
+  width: 100%;
+  background: #f3f3f3;
+  padding: 60px 20px;
+}
+
+.contactWrapper {
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.contactHeader {
+  margin-bottom: 40px;
+}
+
+.contactHeader h1 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.contactHeader p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #666;
+  text-align: center;
+  max-width: 1000px;
+  margin: auto;
+  margin-bottom: 10px;
+}
+
+.contactContent {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 35px;
+  align-items: start;
+}
+.contactFormBox {
+  background: #fff;
+  padding: 40px;
+}
+
+.contactInfoBox {
+  padding: 10px 5px;
+}
+
+.contactFormBox h2,
+.infoCard h3 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.inputRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  color: #222;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 14px 15px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+  resize: none;
+  background: #fff;
+}
+.submitBtn {
+  background: #975b03;
+  color: #fff;
+  border: none;
+  padding: 14px 26px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: fit-content;
+}
+
+.submitBtn:hover {
+  opacity: 0.9;
+}
+
+.contactInfoBox {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.infoCard {
+  padding-bottom: 22px;
+}
+
+.infoCard:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.infoCard p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.infoCard span {
+  color: #975b03;
+  font-weight: 500;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.infoCard span:hover {
+  opacity: 0.8;
+}
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 992px) {
+
+  .contactContent {
+    grid-template-columns: 1fr;
+  }
+
+  .contactFormBox,
+  .contactInfoBox {
+    padding: 32px;
+  }
+
+  .contactHeader h1 {
+    font-size: 32px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .contactSection {
+    padding: 30px 16px;
+    background: #fff;
+  }
+
+  .contactHeader {
+    margin-bottom: 25px;
+  }
+
+  .contactHeader h1 {
+    font-size: 28px;
+    text-align: left;
+  }
+
+  .contactHeader p {
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .contactFormBox,
+  .contactInfoBox {
+    padding: 24px 20px;
+  }
+
+  .inputRow {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contactFormBox h2,
+  .infoCard h3 {
+    font-size: 20px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .contactSection {
+    padding: 28px 12px;
+  }
+
+  .contactHeader h1 {
+    font-size: 24px;
+  }
+
+  .contactHeader p {
+    font-size: 13px;
+  }
+
+  .contactFormBox,
+  .contactInfoBox {
+    padding: 20px 16px;
+  }
+
+  .inputGroup input,
+  .inputGroup textarea {
+    font-size: 13px;
+  }
+
+  .submitBtn {
+    width: 100%;
+  }
+
+  .infoCard p {
+    font-size: 13px;
+  }
+}
+.required {
+  color: red;
+  font-size: 14px;
+}

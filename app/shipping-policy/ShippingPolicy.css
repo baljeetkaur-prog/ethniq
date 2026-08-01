@@ -1,0 +1,197 @@
+.shippingPolicySection {
+  width: 100%;
+  background: #f3f3f3;
+  padding: 60px 20px;
+}
+
+.shippingPolicyWrapper {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+}
+.shippingPolicyBox {
+  background: #fff;
+  padding: 50px;
+}
+
+.shippingPolicyHeader {
+  margin-bottom: 15px;
+  padding-bottom: 20px;
+}
+
+.shippingPolicyHeader h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 14px;
+  letter-spacing: 0.3px;
+  text-align: center; 
+}
+
+.shippingPolicyHeader p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #666;
+  text-align: center; 
+  max-width: 1000px;
+}
+
+.shippingPolicyContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.policyCard {
+  padding: 28px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.policyCard:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.policyCard h2 {
+  font-size: 21px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.policyCard p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.policyCard ul {
+  padding-left: 18px;
+  margin-top: 10px;
+}
+
+.policyCard ul li {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 992px) {
+
+  .shippingPolicySection {
+    padding: 45px 18px;
+  }
+
+  .shippingPolicyWrapper {
+    padding: 38px 32px;
+  }
+
+  .shippingPolicyHeader h1 {
+    font-size: 30px;
+  }
+
+  .policyCard h2 {
+    font-size: 19px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .shippingPolicySection {
+    padding: 28px 16px;
+    background: #fff;
+  }
+    .shippingPolicyHeader h1, .shippingPolicyHeader p{
+    text-align: left; 
+  }
+
+  .shippingPolicyWrapper {
+    padding: 0;
+    background: transparent;
+  }
+
+  .shippingPolicyBox {
+    padding: 0;
+    margin: 0;
+  }
+
+  .shippingPolicyHeader {
+    margin-bottom: 4px;
+    padding-bottom: 0;
+  }
+
+  .shippingPolicyHeader h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+    text-align: left;
+  }
+
+  .shippingPolicyHeader p {
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: left;
+    margin-bottom: 0;
+  }
+
+  .policyCard {
+    padding: 20px 0;
+  }
+
+  .policyCard h2 {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .policyCard p,
+  .policyCard ul li {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .shippingPolicySection {
+    padding: 28px 12px;
+  }
+
+  .shippingPolicyHeader h1 {
+    font-size: 22px;
+  }
+
+  .shippingPolicyHeader p {
+    font-size: 13px;
+  }
+
+  .policyCard h2 {
+    font-size: 16px;
+  }
+
+  .policyCard p,
+  .policyCard ul li {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+}
+.policyCard ul {
+  padding-left: 22px;
+  margin-top: 10px;
+  list-style-type: disc;
+}
+
+.policyCard ul li::marker {
+  color: #000;
+}

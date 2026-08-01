@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+}
+
+.adminLoginPage {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at top left, #f8efe3 0%, transparent 35%),
+    radial-gradient(circle at bottom right, #f2f2f2 0%, transparent 40%),
+    #f7f7f7;
+  padding: 20px;
+}
+
+.adminLoginCard {
+  width: 100%;
+  max-width: 430px;
+  padding: 45px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* LOGO */
+.adminLogo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px;
+}
+
+.adminLogo img {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+.adminLogo span {
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+/* TEXT */
+
+.adminLoginCard h1 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.adminSubtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 35px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* FORM */
+
+.adminForm {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  color: #444;
+  font-weight: 600;
+}
+
+/* INPUT WRAPPER */
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputWrapper input {
+  width: 100%;
+  height: 55px;
+  padding-left: 48px;
+  padding-right: 48px;
+
+  border: 1px solid #ddd;
+  border-radius: 4px;
+
+  background: white;
+
+  font-size: 15px;
+  outline: none;
+
+  transition: all .3s ease;
+}
+
+/* LEFT ICON */
+
+.inputIcon {
+  position: absolute;
+  left: 16px;
+  color: #999;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+/* EYE BUTTON */
+
+.eyeBtn {
+  position: absolute;
+  right: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+
+  cursor: pointer;
+
+  color: #777;
+  font-size: 18px;
+
+  transition: .25s;
+}
+
+.eyeBtn:hover {
+  color: #b88a44;
+}
+
+/* LOGIN BUTTON */
+
+.loginBtn {
+  height: 56px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 8px;
+
+  border: none;
+  border-radius: 4px;
+
+  background: linear-gradient(135deg, #b88a44, #9f7332);
+
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all .3s ease;
+}
+
+.loginBtn svg {
+  font-size: 16px;
+}
+
+
+.loginBtn:active {
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+
+  .adminLoginCard {
+    padding: 30px 22px;
+  }
+
+  .adminLoginCard h1 {
+    font-size: 26px;
+  }
+
+  .adminSubtitle {
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+
+  .inputWrapper input,
+  .loginBtn {
+    height: 50px;
+  }
+
+  .adminLogo {
+    width: 64px;
+    height: 64px;
+  }
+
+  .adminLogo span {
+    font-size: 12px;
+  }
+}
